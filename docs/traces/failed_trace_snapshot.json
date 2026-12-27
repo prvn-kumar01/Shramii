@@ -1,0 +1,7 @@
+{
+  "run_name": "shramii_failed_double_booking_guard",
+  "exception": "UniqueViolation",
+  "error_message": "duplicate key value violates unique constraint \"uq_active_technician_slot\"",
+  "root_cause": "Attempted to assign V07 to (T1, tomorrow, 09:00-11:00) while V01 holds active slot.",
+  "fix": "Decision Agent checks live Postgres slot matrix before booking; partial unique index enforces atomicity at DB layer."
+}

@@ -1,0 +1,28 @@
+{
+  "run_name": "shramii_success_happy_path",
+  "visit_id": "V01",
+  "rag_found": true,
+  "decision": {
+    "action": "keep_confirmed",
+    "visit_id": "V01",
+    "assigned_technician_id": "T1",
+    "assigned_slot_id": "09:00-11:00",
+    "backfilled_waitlist_id": null,
+    "backfilled_customer_name": null,
+    "offered_alternatives": [],
+    "needs_human": false,
+    "handoff_priority": null,
+    "one_line_reason": "Confirmed V01 with T1 (Rajesh Kumar) at 09:00-11:00 (with grounded FAQ reply).",
+    "decision_trace": [
+      {
+        "technician_id": "T1",
+        "technician_name": "Rajesh Kumar",
+        "slot_id": "09:00-11:00",
+        "outcome": "selected",
+        "reason": "existing pre-booked slot confirmed by customer"
+      }
+    ]
+  },
+  "llm_calls_made": 1,
+  "latency_ms": 736.8
+}

@@ -1,0 +1,97 @@
+{
+  "slots": [
+    { "slot_id": "09:00-11:00", "start_time": "09:00", "end_time": "11:00", "label": "Morning Early" },
+    { "slot_id": "11:00-13:00", "start_time": "11:00", "end_time": "13:00", "label": "Late Morning" },
+    { "slot_id": "14:00-16:00", "start_time": "14:00", "end_time": "16:00", "label": "Afternoon" },
+    { "slot_id": "16:00-18:00", "start_time": "16:00", "end_time": "18:00", "label": "Evening" }
+  ],
+  "technicians": [
+    {
+      "technician_id": "T1",
+      "name": "Rajesh Kumar",
+      "phone": "+91-90000-00101",
+      "zone": "Central",
+      "skills": ["ac", "refrigerator"]
+    },
+    {
+      "technician_id": "T2",
+      "name": "Vikram Singh",
+      "phone": "+91-90000-00102",
+      "zone": "West",
+      "skills": ["washing_machine", "microwave"]
+    },
+    {
+      "technician_id": "T3",
+      "name": "Anil Verma",
+      "phone": "+91-90000-00103",
+      "zone": "South",
+      "skills": ["ac", "refrigerator", "washing_machine", "geyser"]
+    }
+  ],
+  "customers": [
+    { "customer_id": "C01", "name": "Aarav Sharma", "phone": "+91-90000-10001", "preferred_language": "en", "address": "B-14 Indiranagar", "landmark": "Near Metro Pillar 42" },
+    { "customer_id": "C02", "name": "Priya Nair", "phone": "+91-90000-10002", "preferred_language": "en", "address": "Flat 402 Koramangala", "landmark": "Opposite Sony Signal" },
+    { "customer_id": "C03", "name": "Rohan Mehta", "phone": "+91-90000-10003", "preferred_language": "hi", "address": "18 Rajendra Nagar", "landmark": "Metro Gate 2 ke paas" },
+    { "customer_id": "C04", "name": "Sneha Verma", "phone": "+91-90000-10004", "preferred_language": "hinglish", "address": "22 Shivaji Nagar", "landmark": "Shiv Mandir ke paas" },
+    { "customer_id": "C05", "name": "Vikash Gupta", "phone": "+91-90000-10005", "preferred_language": "en", "address": "9 Jayanagar 4th Block", "landmark": "Beside Cool Joint" },
+    { "customer_id": "C06", "name": "Ananya Iyer", "phone": "+91-90000-10006", "preferred_language": "en", "address": "71 HSR Sector 2", "landmark": "Near BDA Complex" },
+    { "customer_id": "C07", "name": "Karan Joshi", "phone": "+91-90000-10007", "preferred_language": "en", "address": "12 Whitefield Main Rd", "landmark": "Next to Forum Mall" },
+    { "customer_id": "C08", "name": "Neha Kapoor", "phone": "+91-90000-10008", "preferred_language": "en", "address": "305 Bellandur Lake Rd", "landmark": "Near Ecospace Gate" },
+    { "customer_id": "C09", "name": "Rahul Desai", "phone": "+91-90000-10009", "preferred_language": "en", "address": "44 Malleshwaram 8th Cross", "landmark": "Near Sai Baba Temple" },
+    { "customer_id": "C10", "name": "Pooja Kulkarni", "phone": "+91-90000-10010", "preferred_language": "hinglish", "address": "88 JP Nagar Phase 5", "landmark": "Opposite Central Park" },
+    { "customer_id": "C11", "name": "Deepak Rao", "phone": "+91-90000-20001", "preferred_language": "en", "address": "15 MG Road", "landmark": "Near Trinity Circle" },
+    { "customer_id": "C12", "name": "Meera Pillai", "phone": "+91-90000-20002", "preferred_language": "en", "address": "60 Marathahalli", "landmark": "Behind Kalamandir" },
+    { "customer_id": "C13", "name": "Suresh Yadav", "phone": "+91-90000-20003", "preferred_language": "hi", "address": "7 BTM Layout 2nd Stage", "landmark": "Udupi Garden ke paas" },
+    { "customer_id": "C14", "name": "Farhan Ali", "phone": "+91-90000-20004", "preferred_language": "hinglish", "address": "29 Banashankari", "landmark": "Bus Stand ke piche" }
+  ],
+  "booked_visits": [
+    { "visit_id": "V01", "customer_id": "C01", "technician_id": "T1", "slot_id": "09:00-11:00", "appliance_type": "ac", "issue_summary": "AC cooling check" },
+    { "visit_id": "V02", "customer_id": "C02", "technician_id": "T2", "slot_id": "09:00-11:00", "appliance_type": "washing_machine", "issue_summary": "Drain issue" },
+    { "visit_id": "V03", "customer_id": "C03", "technician_id": "T3", "slot_id": "09:00-11:00", "appliance_type": "refrigerator", "issue_summary": "Cooling low" },
+    { "visit_id": "V04", "customer_id": "C04", "technician_id": "T1", "slot_id": "11:00-13:00", "appliance_type": "ac", "issue_summary": "Water dripping" },
+    { "visit_id": "V05", "customer_id": "C05", "technician_id": "T2", "slot_id": "11:00-13:00", "appliance_type": "microwave", "issue_summary": "Not heating" },
+    { "visit_id": "V06", "customer_id": "C06", "technician_id": "T3", "slot_id": "11:00-13:00", "appliance_type": "geyser", "issue_summary": "Slow heating" },
+    { "visit_id": "V07", "customer_id": "C07", "technician_id": "T1", "slot_id": "14:00-16:00", "appliance_type": "ac", "issue_summary": "Reschedule request" },
+    { "visit_id": "V08", "customer_id": "C08", "technician_id": "T2", "slot_id": "14:00-16:00", "appliance_type": "washing_machine", "issue_summary": "Drum PCB error" },
+    { "visit_id": "V09", "customer_id": "C09", "technician_id": "T3", "slot_id": "14:00-16:00", "appliance_type": "washing_machine", "issue_summary": "Unusual smell reported" },
+    { "visit_id": "V10", "customer_id": "C10", "technician_id": "T3", "slot_id": "16:00-18:00", "appliance_type": "ac", "issue_summary": "Routine check" }
+  ],
+  "waiting_list": [
+    {
+      "waitlist_id": "W01",
+      "customer_id": "C11",
+      "appliance_type": "ac",
+      "issue_summary": "Split AC not cooling at all",
+      "preferred_slot_id": "11:00-13:00",
+      "priority_score": 100,
+      "waitlisted_hours_ago": 48
+    },
+    {
+      "waitlist_id": "W02",
+      "customer_id": "C12",
+      "appliance_type": "refrigerator",
+      "issue_summary": "Freezer frost build-up",
+      "preferred_slot_id": "09:00-11:00",
+      "priority_score": 85,
+      "waitlisted_hours_ago": 36
+    },
+    {
+      "waitlist_id": "W03",
+      "customer_id": "C13",
+      "appliance_type": "washing_machine",
+      "issue_summary": "Spin cycle noisy",
+      "preferred_slot_id": "16:00-18:00",
+      "priority_score": 70,
+      "waitlisted_hours_ago": 24
+    },
+    {
+      "waitlist_id": "W04",
+      "customer_id": "C14",
+      "appliance_type": "geyser",
+      "issue_summary": "Thermostat trip",
+      "preferred_slot_id": "14:00-16:00",
+      "priority_score": 60,
+      "waitlisted_hours_ago": 12
+    }
+  ]
+}
