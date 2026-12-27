@@ -10,3 +10,9 @@ checkpoints.db*
 *.log
 .DS_Store
 Thumbs.db
+
+# Local prep, planning, and prompt docs (keep locally, exclude from GitHub)
+docs/demo_script_3min.md
+docs/interview_prep.md
+ai_ml_intern_assignment_plan_voice_ai_agent.md
+Shramii - AI-ML Interns Assignment.md
